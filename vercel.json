@@ -1,0 +1,1 @@
+{"buildCommand":"npm run build","outputDirectory":"apps/daily-journal/dist","installCommand":"npm install","framework":"vite","rewrites":[{"source":"/(.*)","destination":"/index.html"}]}
